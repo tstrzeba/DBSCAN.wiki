@@ -64,3 +64,7 @@ The only thing that is necessary to run comparison test is to start script sciki
 * Scikit average time of computing = 0.08937
 * Our version average time of computing = 35.53449
 * Our algorithm is 397.63 slower than algorithm from scikit
+
+Plots based on data include above:
+![comp1](https://github.com/tstrzeba/DBSCAN/blob/master/docs/wiki/comp1.jpg)
+![comp2](https://github.com/tstrzeba/DBSCAN/blob/master/docs/wiki/comp2.jpg)
