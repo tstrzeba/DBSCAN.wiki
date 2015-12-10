@@ -14,3 +14,6 @@ Welcome on wiki page of DBSCAN clustering algorithm. Main target is to prepare o
 * Scikit
 
 ## Example of usage
+### Comparison of generated clusters on random data
+The only thing that is necessary to run comparison test is to start script scikitresults_test.py included in test directory. Effects of our approache and scikit solution show pictures below.
+
