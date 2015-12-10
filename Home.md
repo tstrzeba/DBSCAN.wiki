@@ -1,6 +1,6 @@
 # DBSCAN - python approach
 
-Welcome on wiki page of DBSCAN clustering algorithm. Main target is to prepare our own implementation of DBSCAN clustering algorithm in object oriented script language like Python.
+Welcome on wiki page of DBSCAN clustering algorithm. Main target is prepareing our own implementation of DBSCAN clustering algorithm in object oriented script language like Python.
 
 ## About DBscan - Wikipedia source
 
