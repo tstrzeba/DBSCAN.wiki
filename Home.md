@@ -30,7 +30,7 @@ The only thing that is necessary to run comparison test is to start script sciki
 * Our version average time of computing = 0.00308
 * Our algorithm is 12.42 slower than algorithm from scikit
 
-* **Number of samples: 500**
+**Number of samples: 500**
 * Scikit average time of computing = 0.00143
 * Our version average time of computing = 0.08387
 * Our algorithm is 58.70 slower than algorithm from scikit
@@ -41,8 +41,8 @@ The only thing that is necessary to run comparison test is to start script sciki
 * Our algorithm is 105.76 slower than algorithm from scikit
 
 **Number of samples: 2000**
-*Scikit average time of computing = 0.01239*
-*Our version average time of computing = 1.33483*
+*Scikit average time of computing = 0.01239
+*Our version average time of computing = 1.33483
 *Our algorithm is 107.69 slower than algorithm from scikit
 
 **Number of samples: 3000**
